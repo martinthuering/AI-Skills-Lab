@@ -1,0 +1,10 @@
+# Qwen and QDivZero capability evidence — 2026-12-21
+
+Dated observations, not guaranteed plan terms or approved routing policy. Recheck when relevant.
+
+- QDivZero Unlimited Lite reported €7.95/month, 2 concurrent, 0 included credits. No subscription changes, support ticket, stress test or paid fallback authorized. UI tests user-confirmed no extra charges; direct API billing not yet confirmed. Fair-use thresholds, default reasoning mapping and actual budgets unknown.
+- Chat UI Default/Instant/Low/High/Extra High exercised. Six solutions, 1009 independent checks each reported passed; author tests 88/90. No timings; narrow task, no general superiority claim. Provisional routing Default Focused, High Engineering, Extra High complex, not approved policy. Open WebUI Extra High unavailable in observed UI; B04 pending.
+- Authenticated /v1/models returned exact IDs unlimited:qwen/qwen4-35b and suffixes -pi, -hermes, -opencode; advertised context_length 262144 and completion/tools/vision. Actual maximum context/output not tested. No reasoning metadata. Direct API default/high/xhigh accepted, same correct task result, elapsed 19.912/15.044/9.828 s, total tokens 1140/1181/1158; no separate reasoning token accounting. No proof of honored effort or speed ranking.
+- Windows 11 Pro x64, Git 2.56.1.windows.2, Python 3.14.5 venv, OpenCode 2.6.6 standalone verified. Node/Docker/OpenCode not on PATH; Docker deployment unverified. Windows Sandbox remains disabled. Existing production provider qdivzero uses @opencode/ai/providers/openai-compatible, settings.baseURL and models array variants with id/body. Candidate local variants high/xhigh set body.reasoning_effort. CLI model suffix #high/#xhigh, not separate --variant. Default request captured with no reasoning_effort, stream true, exact model, max_completion_tokens 32000 (client-generated, not provider limit). High/xhigh wire transmission pending. No real inference observed in local experiment; external traffic not independently monitored.
+
+See MGQC_CAPABILITY_CHECKPOINT.md for remaining validation and proposal status.
